@@ -30,3 +30,32 @@ let somenumber = 34
 let stringNumber = String(somenumber)
 console.log(stringNumber)
 console.log(typeof stringNumber)
+
+/* ***********^^^^^***OPERATIONS***^^^^^************ */
+let value = 4
+let negvalue = -value
+console.log(negvalue)
+
+console.log(2+3)
+console.log(2-3)
+console.log(2*3)
+console.log(2**3) // 2 ki power 3
+console.log(2%3) // remainder or modulous
+
+let str1 = "anushka"
+let str2 = "_mishra"
+
+str3 = str1 + str2
+console.log(str3);
+
+console.log("1" + 2);
+console.log(1 + "2");
+console.log('1' + 2 + 2);
+console.log(1 + 2 + "2");
+// if initial string then all s considered as string and if initially num then aded like number
+// try to write more clean code with brackets
+
+let gamecounter= 100
+gamecounter++
+console.log(gamecounter);
+// prefix and postfix increamental works differently
