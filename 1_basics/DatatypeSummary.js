@@ -62,3 +62,12 @@ console.log(typeof hero );
 //        Arrays  =>  object
 //        Function  =>  function
 //        Object  =>  object
+
+
+
+
+//++++++++++++++++++++++++++MEMORY++++++++++++++++++++++++++++++++
+
+// Stack (Primitive) , Heap (Non-Primitive)
+//if something is changed in STACK thne it doesnt affect the original vaue bcz a COPY of it is passed
+// in HEAP changes done also changes the original value cux it takes reference from original only
