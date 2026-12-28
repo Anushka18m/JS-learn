@@ -33,7 +33,7 @@ const bigNumber = 9234567890987654328n
 
 // Arrays, Objects, Functions
 
-// here dataype of all is function and of function is object function
+// here dataype of all is object and of function is object function
 const hero = ['ansuhka' , 'virag', 'red' ,'blue'] ;
 
 let myObj = {
@@ -46,3 +46,19 @@ const myFunction = function(){
 
 } 
 console.log(typeof hero );
+
+
+// Return type of variables in JavaScript
+// 1) Primitive Datatypes
+//        Number => number
+//        String  => string
+//        Boolean  => boolean
+//        null  => object
+//        undefined  =>  undefined
+//        Symbol  =>  symbol
+//        BigInt  =>  bigint
+
+// 2) Non-primitive Datatypes
+//        Arrays  =>  object
+//        Function  =>  function
+//        Object  =>  object
