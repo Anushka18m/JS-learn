@@ -1,0 +1,42 @@
+// ARRAYS is an Object can store a collection of multiple item on a single variable
+// () PAranthesis
+// [] Brackets
+// {} Braces
+const myArr = [ 1,2,4,5, true, "anusha"] 
+console.log(myArr[2]);
+// JS Arrays are Resizable
+// JS Array copy are Shallow Copy : properties share the same reference point
+
+// A DEEP COPY of an object is a copy whose properties do not share the same reference point
+
+ const myArr2 = new Array (3,44, false,'as',7)
+
+ // ARRAY METHODS 
+//  myArr.push(6)
+//  myArr.pop()
+//  console.log(myArr);
+  //myArr.unshift(9) // 9 gets added at the start of the array
+  // all the values shift by one place so time consuming 
+  myArr.shift()  // removes the first element of the array
+  console.log(myArr.includes(9));
+  console.log(myArr.indexOf(19)); // doesnt exist hence -1
+
+  const newArr = myArr.join() // converts to string
+//   console.log(newArr);
+//   console.log(typeof newArr);
+  
+  console.log(myArr); 
+
+  // SLICE & SPLICE ===========
+
+  console.log("A" , myArr)
+  const myn1 = myArr.slice(1,3) // 1 included and 3 not included
+  console.log(myn1);
+  console.log("B" , myArr)
+
+  const myn2 = myArr.splice(1,3) // includes end value as well
+console.log(myn2);
+console.log("c", myArr); // it gives the rest elements basically joins them
+
+// SPLICE MANIPULATES the Original Array
+
