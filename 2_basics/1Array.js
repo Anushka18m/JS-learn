@@ -36,7 +36,7 @@ console.log(myArr[2]);
 
   const myn2 = myArr.splice(1,3) // includes end value as well
 console.log(myn2);
-console.log("c", myArr); // it gives the rest elements basically joins them
+console.log("c", myArr); // it gives the rest left out elements, basically joins them
 
 // SPLICE MANIPULATES the Original Array
-
+// changes the original element
