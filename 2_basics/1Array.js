@@ -39,6 +39,7 @@ console.log(myn2);
 console.log("c", myArr); // it gives the rest left out elements, basically joins them
 
 // SPLICE MANIPULATES the Original Array
+// i.e it changes the array
 // changes the original element
 // after splice it will give the element with index 0,4,5,... 
 // like that 
