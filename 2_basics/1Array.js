@@ -40,4 +40,5 @@ console.log("c", myArr); // it gives the rest left out elements, basically joins
 
 // SPLICE MANIPULATES the Original Array
 // changes the original element
-// after splice it will give the element with index 0,4,5,... like that
+// after splice it will give the element with index 0,4,5,... 
+// like that 
