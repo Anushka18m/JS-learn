@@ -23,7 +23,7 @@ console.log(myArr[2]);
 
   const newArr = myArr.join() // converts to string
 //   console.log(newArr);
-//   console.log(typeof newArr);
+ console.log(typeof newArr); // string
   
   console.log(myArr); 
 
