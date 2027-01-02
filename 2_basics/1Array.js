@@ -30,11 +30,11 @@ console.log(myArr[2]);
   // SLICE & SPLICE ===========
 
   console.log("A" , myArr)
-  const myn1 = myArr.slice(1,3) // 1 included and 3 not included
+  const myn1 = myArr.slice(1,3) // index 1 included and 3 not included
   console.log(myn1);
   console.log("B" , myArr)
 
-  const myn2 = myArr.splice(1,3) // includes end value as well
+  const myn2 = myArr.splice(1,3) // includes end value index as well
 console.log(myn2);
 console.log("c", myArr); // it gives the rest left out elements, basically joins them
 
