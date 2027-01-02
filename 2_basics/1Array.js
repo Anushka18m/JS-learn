@@ -1,8 +1,8 @@
-// ARRAYS is an Object can store a collection of multiple item on a single variable
-// () PAranthesis
+// ARRAYS is an Object can store a collection of multiple datatype item on a single variable
+// () Paranthesis
 // [] Brackets
 // {} Braces
-const myArr = [ 1,2,4,5, true, "anusha"] 
+const myArr = [ 1,2,4,5, true, "anushka"] 
 console.log(myArr[2]);
 // JS Arrays are Resizable
 // JS Array copy are Shallow Copy : properties share the same reference point
@@ -12,13 +12,13 @@ console.log(myArr[2]);
  const myArr2 = new Array (3,44, false,'as',7)
 
  // ARRAY METHODS 
-//  myArr.push(6)
-//  myArr.pop()
+//  myArr.push(6) // adds a new element at the last of the array
+//  myArr.pop() // removes the last element of the array
 //  console.log(myArr);
   //myArr.unshift(9) // 9 gets added at the start of the array
   // all the values shift by one place so time consuming 
   myArr.shift()  // removes the first element of the array
-  console.log(myArr.includes(9));
+  console.log(myArr.includes(9)); // check if it includes
   console.log(myArr.indexOf(19)); // doesnt exist hence -1
 
   const newArr = myArr.join() // converts to string
